@@ -1,0 +1,179 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    height: 700px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.container{
+    /* border: 2px solid red; */
+    width: 500px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.child{
+    border:  solid black;
+    height: 20px;
+    width: 10px;
+    /* border-radius: 0%; */
+    background-color: black;
+}
+.child-1{
+    border:  solid black;
+    height: 100px;
+    width: 10px;
+    border-radius: 40%;
+    background-color: black;
+    animation-name: a;
+    animation-duration: 1s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;  
+}
+@keyframes a {
+    0%{
+        transform: scaleY(0);
+    }
+    20%{
+        transform: scale(2);
+    }
+}
+.child-2{
+    border:  solid black;
+    height: 110px;
+    width: 10px;
+    border-radius: 40%;
+    background-color: black;
+    animation-name:a;
+    animation-duration: 1.5s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;  
+}
+@keyframes a {
+    0%{
+        transform: scale(0);
+    }
+    20%{
+        transform: scale(2);
+    }
+}
+.child-3{
+    border:  solid black;
+    height: 120px;
+    width: 10px;
+    border-radius: 40%;
+    background-color: black;
+    animation-name: a;
+    animation-duration: 1s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;  
+}
+@keyframes a {
+    0%{
+        transform: scale(0);
+    }
+    20%{
+        transform: scale(2);
+    }
+}
+.child-4{
+    border:  solid black;
+    height: 130px;
+    width: 10px;
+    border-radius: 40%;
+    background-color: black;
+    animation-name: a;
+    animation-duration: 1.5s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;  
+}
+@keyframes a {
+    0%{
+        transform: scale(0);
+    }
+    20%{
+        transform: scale(2);
+    }
+}
+.child-5{
+    border:  solid black;
+    height: 130px;
+    width: 10px;
+    border-radius: 40%;
+    background-color: black;
+    animation-name: a;
+    animation-duration: 1s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;  
+}
+@keyframes a {
+    0%{
+        transform: scale(0);
+    }
+    20%{
+        transform: scale(2);
+    }
+}
+.child-6{
+    border:  solid black;
+    height: 120px;
+    width: 10px;
+    border-radius: 40%;
+    background-color: black;
+    animation-name: a;
+    animation-duration: 1.5s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;  
+}
+@keyframes a {
+    0%{
+        transform: scale(0);
+    }
+    20%{
+        transform: scale(2);
+    }
+}
+.child-7{
+    border:  solid black;
+    height: 110px;
+    width: 10px;
+    border-radius: 40%;
+    background-color: black;
+    animation-name: a;
+    animation-duration: 1s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;  
+}
+@keyframes a {
+    0%{
+        transform: scale(0);
+    }
+    20%{
+        transform: scale(2);
+    }
+}
+.child-8{
+    border:  solid black;
+    height: 100px;
+    width: 10px;
+    border-radius: 40%;
+    background-color: black;
+    animation-name: a;
+    animation-duration: 1s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;  
+}
+@keyframes a {
+    0%{
+        transform: scale(0);
+    }
+    20%{
+        transform: scale(2);
+    }
+}
